@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Kopi LIBS Purbalingga | Brewing &amp; Roasting</title>
+  <meta name="description" content="Toko Kopi LIBS Purbalingga. Brewing dan Roasting di Jl. Ahmad Yani No. 7, Selatan Makam Pahlawan. Buka mulai 07.00 WIB untuk Ngopag sampai larut malam.">
+  <meta name="theme-color" content="#F6F1E7">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Langsung ke konten utama</a>
+
+  <header class="site-header" id="beranda">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="#beranda" aria-label="Toko Kopi LIBS Purbalingga, kembali ke atas">
+        <span class="brand-seal" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="44" height="44" focusable="false">
+            <circle cx="32" cy="32" r="30" fill="#F6F1E7" stroke="#201814" stroke-width="2"></circle>
+            <ellipse cx="32" cy="18" rx="5.5" ry="7.5" transform="rotate(14 32 18)" fill="none" stroke="#201814" stroke-width="1.8"></ellipse>
+            <path d="M33.2 11.4 C30.5 16.5 33.4 19.2 30.8 24.6" fill="none" stroke="#201814" stroke-width="1.5" stroke-linecap="round"></path>
+            <text x="32" y="38.5" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="11.5" letter-spacing="3.2" fill="#201814">LIBS</text>
+            <text x="32" y="48.5" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="5.3" letter-spacing="1.4" fill="#56473E">TOKO KOPI</text>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Toko Kopi LIBS</span>
+          <span class="brand-city">Purbalingga</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#menu">Menu</a></li>
+          <li><a class="nav-link" href="#roasting">Roasting</a></li>
+          <li><a class="nav-link" href="#suasana">Ngopag &amp; Suasana</a></li>
+          <li><a class="nav-link" href="#lokasi">Lokasi</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-compact" href="#lokasi">Kunjungi Kedai</a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+          aria-label="Buka menu navigasi"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileNavDrawer" hidden>
+      <nav class="mobile-drawer-nav" aria-label="Navigasi ponsel">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="#menu">Daftar Menu &amp; Harga</a></li>
+          <li><a class="mobile-nav-link" href="#roasting">Brewing &amp; Roasting</a></li>
+          <li><a class="mobile-nav-link" href="#suasana">Ngopag &amp; Suasana</a></li>
+          <li><a class="mobile-nav-link" href="#lokasi">Lokasi &amp; Jam Buka</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <p class="mobile-drawer-meta">Jl. Ahmad Yani No. 7, Selatan Makam Pahlawan, Purbalingga</p>
+          <div class="mobile-drawer-cta">
+            <a class="btn btn-primary" href="https://wa.me/6285258462606?text=Halo%20Toko%20Kopi%20LIBS%2C%20saya%20mau%20tanya%20menu%20dan%20ketersediaan%20hari%20ini." target="_blank" rel="noopener noreferrer">Chat WhatsApp LIBS</a>
+            <a class="btn btn-outline" href="https://maps.google.com/?q=Toko+Kopi+LIBS+Purbalingga" target="_blank" rel="noopener noreferrer">Buka Google Maps</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- SECTION 1: EDITORIAL ASYMMETRIC HERO -->
+    <section class="hero surface-paper" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="live-status" id="liveStatus" aria-live="polite">
+            <span class="status-dot" id="liveStatusDot" aria-hidden="true"></span>
+            <span class="status-text" id="liveStatusText">Buka setiap hari mulai 07.00 WIB</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Seduhan pagi sampai lewat tengah malam di Jl. Ahmad Yani.
+          </h1>
+
+          <p class="hero-lead">
+            Toko Kopi LIBS Purbalingga menyangrai dan menyeduh sendiri kopi hariannya di selatan Makam Pahlawan. Mampir habis gowes pagi, lanjut nongkrong santai sampai larut.
+          </p>
+
+          <div class="hero-cta-group">
+            <a class="btn btn-primary" href="#menu">Lihat Daftar Menu</a>
+            <a class="btn btn-outline" href="https://maps.google.com/?q=Toko+Kopi+LIBS+Purbalingga" target="_blank" rel="noopener noreferrer">Arahkan ke Kedai</a>
+          </div>
+
+          <dl class="hero-ledger" aria-label="Informasi singkat kedai">
+            <div class="ledger-cell">
+              <dt>Minggu - Kamis</dt>
+              <dd class="mono-num">07.00 - 24.00 WIB</dd>
+            </div>
+            <div class="ledger-cell">
+              <dt>Jumat - Sabtu</dt>
+              <dd class="mono-num">07.00 - 02.00 WIB</dd>
+            </div>
+            <div class="ledger-cell">
+              <dt>Lokasi</dt>
+              <dd>Jl. Ahmad Yani No. 7, Kandang Gampang</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="photo-frame photo-frame-hero">
+            <img
+              src="assets/hero-bar.jpg"
+              alt="Mesin espresso bar kopi dengan cangkir keramik hangat di atasnya"
+              width="1280"
+              height="854"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </div>
+          <figcaption class="photo-caption">
+            <span class="caption-label">Brewing &amp; Roasting</span>
+            <span class="caption-note">Foto ilustrasi konsep bar espresso. Siap diganti dokumentasi asli @libskopi.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PRINTED LEDGER MENU EXPLORER -->
+    <section class="menu-section surface-paper-alt" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-intro menu-intro">
+          <div class="section-intro-main">
+            <p class="section-kicker">Daftar Menu Asli</p>
+            <h2 id="menu-heading" class="section-title">Dari kopi susu creamy sampai mocktail kopi dingin.</h2>
+            <p class="section-desc">
+              Pilih kategori atau cari langsung minuman yang kamu mau. Klik tombol Catat untuk menyusun daftar pesanan lalu kirim lewat WhatsApp atau jadikan patokan sebelum datang ke bar.
+            </p>
+          </div>
+          <div class="stamp-badge" aria-hidden="true">
+            <span>TOKO KOPI LIBS</span>
+            <span>PURBALINGGA</span>
+          </div>
+        </div>
+
+        <div class="menu-workspace">
+          <aside class="menu-spotlight" aria-label="Sorotan minuman LIBS">
+            <figure class="spotlight-figure">
+              <div class="photo-frame">
+                <img
+                  src="assets/signature-drinks.jpg"
+                  alt="Secangkir latte hangat dengan latte art di atas meja kayu berlatar dedaunan pagi"
+                  width="1280"
+                  height="853"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <figcaption class="photo-caption">
+                <span class="caption-label">The People's Favorites</span>
+                <span class="caption-note">Foto ilustrasi konsep menu. Harga merujuk katalog pesan-antar Toko Kopi LIBS.</span>
+              </figcaption>
+            </figure>
+
+            <div class="spotlight-note">
+              <h3 class="spotlight-heading">Catatan Harga &amp; Opsi</h3>
+              <p>
+                Harga yang tertera mengikuti referensi katalog GoFood Toko Kopi LIBS Purbalingga dan dapat menyesuaikan kebijakan di bar. Tersedia pilihan House Blend maupun Full Arabika.
+              </p>
+              <a class="text-link" href="https://libskopi.taplink.bio" target="_blank" rel="noopener noreferrer">Buka tautan resmi libskopi.taplink.bio</a>
+            </div>
+          </aside>
+
+          <div class="menu-ledger-panel">
+            <div class="menu-controls">
+              <div class="category-tabs" role="tablist" aria-label="Kategori menu Toko Kopi LIBS" id="menuTabs">
+                <button type="button" class="tab-btn" role="tab" aria-selected="true" data-category="favorit" id="tab-favorit" aria-controls="menuPanel">Favorit</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="creamy" id="tab-creamy" aria-controls="menuPanel">Creamy Coffee</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="mocktail" id="tab-mocktail" aria-controls="menuPanel">Mocktail &amp; Black</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="coconut-oat" id="tab-coconut-oat" aria-controls="menuPanel">Coconut &amp; Oat</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="matcha-choco" id="tab-matcha-choco" aria-controls="menuPanel">Matcha &amp; Choco</button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="semua" id="tab-semua" aria-controls="menuPanel">Semua Menu</button>
+              </div>
+
+              <div class="menu-search-row">
+                <div class="search-field">
+                  <label for="menuSearch" class="sr-only">Cari nama minuman di daftar menu</label>
+                  <input
+                    type="search"
+                    id="menuSearch"
+                    class="input-control"
+                    placeholder="Cari menu, misal Butterscotch, Matcha, Montblanc..."
+                    autocomplete="off"
+                  >
+                  <button type="button" id="clearSearchBtn" class="clear-search-btn" hidden aria-label="Hapus pencarian menu">Hapus</button>
+                </div>
+                <p class="menu-count" id="menuCount" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="menu-panel" id="menuPanel" role="tabpanel" aria-labelledby="tab-favorit">
+              <!-- Loading State (R-27) -->
+              <div class="ui-state ui-state-loading" id="menuLoading" hidden role="status" aria-live="polite">
+                <span class="state-spinner" aria-hidden="true"></span>
+                <p>Menyiapkan daftar menu Toko Kopi LIBS...</p>
+              </div>
+
+              <!-- Error State (R-27) -->
+              <div class="ui-state ui-state-error" id="menuError" hidden role="alert">
+                <h3 class="state-title">Daftar menu gagal dimuat</h3>
+                <p>Terjadi kendala saat menampilkan daftar minuman. Muat ulang daftar untuk mencoba lagi.</p>
+                <button type="button" class="btn btn-outline" id="retryMenuBtn">Muat Ulang Menu</button>
+              </div>
+
+              <!-- Empty State (R-27) -->
+              <div class="ui-state ui-state-empty" id="menuEmpty" hidden role="status" aria-live="polite">
+                <h3 class="state-title" id="menuEmptyTitle">Menu tidak ditemukan</h3>
+                <p id="menuEmptyDesc">Coba kata kunci lain seperti Latte, Montblanc, Oat, atau Matcha.</p>
+                <button type="button" class="btn btn-outline" id="resetFilterBtn">Tampilkan Semua Menu</button>
+              </div>
+
+              <!-- Populated Menu Ledger -->
+              <ul class="menu-list" id="menuList" aria-label="Daftar minuman"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: DARK ROAST BAND (BREWING & ROASTING) -->
+    <section class="roast-section surface-roast" id="roasting" aria-labelledby="roasting-heading">
+      <div class="container roast-grid">
+        <figure class="roast-visual reveal-item">
+          <div class="photo-frame photo-frame-dark">
+            <img
+              src="assets/roasting-beans.jpg"
+              alt="Biji kopi yang baru selesai disangrai turun dari mesin roaster ke baki pendingin"
+              width="1280"
+              height="852"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+          <figcaption class="photo-caption photo-caption-dark">
+            <span class="caption-label">Roastery &amp; Biji Kopi</span>
+            <span class="caption-note">Foto ilustrasi proses sangrai. Siap diganti foto mesin &amp; kemasan biji kopi LIBS.</span>
+          </figcaption>
+        </figure>
+
+        <div class="roast-content reveal-item">
+          <p class="section-kicker kicker-dark">Brewing &amp; Roasting</p>
+          <h2 id="roasting-heading" class="section-title title-dark">
+            Disangrai sendiri untuk cangkir di bar dan seduhan di rumah.
+          </h2>
+          <p class="roast-lead">
+            Selain menyeduh langsung di bar Jl. Ahmad Yani, Toko Kopi LIBS mengelola proses roasting untuk menjaga karakter rasa setiap minuman berbasis espresso maupun seduhan manual.
+          </p>
+
+          <div class="brew-switcher" role="tablist" aria-label="Pilihan gaya seduhan LIBS" id="brewTabs">
+            <button type="button" class="brew-tab" role="tab" aria-selected="true" data-brew="house-blend" id="brew-tab-house" aria-controls="brewDetailPanel">House Blend</button>
+            <button type="button" class="brew-tab" role="tab" aria-selected="false" data-brew="full-arabika" id="brew-tab-arabika" aria-controls="brewDetailPanel">Full Arabika</button>
+            <button type="button" class="brew-tab" role="tab" aria-selected="false" data-brew="biji-kopi" id="brew-tab-biji" aria-controls="brewDetailPanel">Biji Kopi Sangrai</button>
+          </div>
+
+          <div class="brew-detail" id="brewDetailPanel" role="tabpanel" aria-labelledby="brew-tab-house" aria-live="polite">
+            <h3 class="brew-detail-title" id="brewTitle">House Blend untuk Creamy Coffee</h3>
+            <p class="brew-detail-body" id="brewDesc">
+              Diracik agar body kopi tetap tegas saat bertemu susu, butterscotch, maupun gula aren. Menjadi basis menu favorit seperti Libs Creamy Latte dan Sea Salt Butterscotch.
+            </p>
+            <p class="brew-detail-meta" id="brewMeta">Cocok untuk: Es kopi susu creamy, Longblack Blend Ice</p>
+          </div>
+
+          <div class="roast-actions">
+            <a
+              class="btn btn-light"
+              href="https://wa.me/6285258462606?text=Halo%20Toko%20Kopi%20LIBS%2C%20saya%20mau%20tanya%20stok%20biji%20kopi%20sangrai%20yang%20ready%20minggu%20ini."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Tanya Stok Biji Kopi via WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: NGOPAG & SUASANA (WOVEN KRAFT TEXTURE) -->
+    <section class="suasana-section surface-kraft" id="suasana" aria-labelledby="suasana-heading">
+      <div class="container">
+        <div class="suasana-layout">
+          <div class="suasana-story reveal-item">
+            <p class="section-kicker">Ngopag &amp; Peeps</p>
+            <h2 id="suasana-heading" class="section-title">
+              Dua ritme dalam satu kedai: pagi yang tenang, malam yang panjang.
+            </h2>
+            <p class="section-desc">
+              Toko Kopi LIBS bukan cuma tempat singgah sebentar. Dari meja luar ruangan yang ramai saat malam sampai sesi ngopi pagi sehabis bersepeda, ritme kedai mengikuti kebiasaan warga Purbalingga.
+            </p>
+
+            <ol class="rhythm-list">
+              <li class="rhythm-item">
+                <span class="rhythm-time mono-num">07.00 WIB</span>
+                <div class="rhythm-body">
+                  <h3>Ngopag (Ngopi Pagi)</h3>
+                  <p>Pintu buka pukul tujuh pagi. Pas buat isi kafein sebelum berangkat kerja atau rehat sejenak bareng rombongan gowes di sekitar Jl. Ahmad Yani.</p>
+                </div>
+              </li>
+              <li class="rhythm-item">
+                <span class="rhythm-time mono-num">Sore - 02.00</span>
+                <div class="rhythm-body">
+                  <h3>Nongkrong Tanpa Buru-buru</h3>
+                  <p>Area duduk santai tetap buka hingga pukul 24.00 pada Minggu sampai Kamis, dan lanjut hingga 02.00 dini hari di malam Jumat dan Sabtu.</p>
+                </div>
+              </li>
+              <li class="rhythm-item">
+                <span class="rhythm-time mono-num">Komunitas</span>
+                <div class="rhythm-body">
+                  <h3>Peeps &amp; Kolaborasi Kedai</h3>
+                  <p>Aktif menggelar acara kolaborasi sesama kedai kopi lokal dan menyapa komunitas lewat dokumentasi keseharian di Instagram dan Threads @libskopi.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="suasana-aside reveal-item">
+            <figure class="suasana-figure">
+              <div class="photo-frame">
+                <img
+                  src="assets/ngopag-suasana.jpg"
+                  alt="Tangan barista menuang susu hangat membentuk latte art ke dalam gelas saji"
+                  width="1280"
+                  height="853"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <figcaption class="photo-caption">
+                <span class="caption-label">Seduhan Langsung di Bar</span>
+                <span class="caption-note">Foto ilustrasi konsep. Lihat keseharian kedai langsung di akun resmi @libskopi.</span>
+              </figcaption>
+            </figure>
+
+            <div class="social-proof-box">
+              <h3>Ikuti Kabar &amp; Event Terbaru</h3>
+              <p>Jadwal kolaborasi kedai, rilis biji kopi baru, dan dokumentasi Peeps dibagikan rutin di kanal resmi Toko Kopi LIBS.</p>
+              <div class="social-links">
+                <a class="btn btn-outline" href="https://instagram.com/libskopi" target="_blank" rel="noopener noreferrer">Instagram @libskopi</a>
+                <a class="btn btn-outline" href="https://threads.net/@libskopi" target="_blank" rel="noopener noreferrer">Threads @libskopi</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: LOKASI, JAM BUKA & FORM KONTAK -->
+    <section class="visit-section surface-paper" id="lokasi" aria-labelledby="lokasi-heading">
+      <div class="container visit-grid">
+        <div class="visit-card reveal-item">
+          <p class="section-kicker">Mampir ke Kedai</p>
+          <h2 id="lokasi-heading" class="section-title">Lokasi &amp; Jam Buka</h2>
+
+          <address class="visit-address">
+            <strong>Toko Kopi LIBS Purbalingga</strong><br>
+            Jl. Ahmad Yani No. 7 (Selatan Makam Pahlawan)<br>
+            Karangpoh Kulon, Kandang Gampang, Purbalingga, Jawa Tengah
+          </address>
+
+          <dl class="hours-table">
+            <div class="hours-row">
+              <dt>Minggu - Kamis</dt>
+              <dd class="mono-num">07.00 - 24.00 WIB</dd>
+            </div>
+            <div class="hours-row">
+              <dt>Jumat - Sabtu</dt>
+              <dd class="mono-num">07.00 - 02.00 WIB</dd>
+            </div>
+            <div class="hours-row">
+              <dt>WhatsApp</dt>
+              <dd><a class="inline-link mono-num" href="tel:+6285258462606">0852-5846-2606</a></dd>
+            </div>
+            <div class="hours-row">
+              <dt>Pesan Antar</dt>
+              <dd>Tersedia di GoFood (Toko Kopi LIBS)</dd>
+            </div>
+          </dl>
+
+          <div class="visit-actions">
+            <a class="btn btn-primary" href="https://maps.google.com/?q=Toko+Kopi+LIBS+Purbalingga" target="_blank" rel="noopener noreferrer">Buka Rute Google Maps</a>
+            <a class="btn btn-outline" href="https://libskopi.taplink.bio" target="_blank" rel="noopener noreferrer">Tautan Taplink Resmi</a>
+          </div>
+        </div>
+
+        <div class="contact-card reveal-item">
+          <p class="section-kicker">Pesan &amp; Kolaborasi</p>
+          <h2 class="contact-title">Tanya Stok, Pesan Rombongan, atau Kolaborasi</h2>
+          <p class="contact-desc">
+            Isi formulir singkat ini untuk menyiapkan pesan terstruktur langsung ke WhatsApp resmi Toko Kopi LIBS.
+          </p>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="senderName">Nama kamu</label>
+              <input
+                type="text"
+                id="senderName"
+                name="senderName"
+                class="input-control"
+                placeholder="Tulis nama kamu"
+                required
+                aria-describedby="senderNameError"
+              >
+              <p class="field-error" id="senderNameError" role="alert" hidden></p>
+            </div>
+
+            <div class="form-group">
+              <label for="inquiryTopic">Keperluan</label>
+              <select id="inquiryTopic" name="inquiryTopic" class="input-control">
+                <option value="Pesan minuman / ambil di tempat">Pesan minuman / ambil di tempat</option>
+                <option value="Tanya stok biji kopi sangrai">Tanya stok biji kopi sangrai</option>
+                <option value="Ngopag rombongan / reservasi tempat">Ngopag rombongan / reservasi tempat</option>
+                <option value="Kolaborasi acara / kerja sama">Kolaborasi acara / kerja sama</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Pesan</label>
+              <textarea
+                id="senderMessage"
+                name="senderMessage"
+                rows="4"
+                class="input-control"
+                placeholder="Tulis pesanan, jumlah orang, atau pertanyaan kamu..."
+                required
+                aria-describedby="senderMessageError"
+              ></textarea>
+              <p class="field-error" id="senderMessageError" role="alert" hidden></p>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="contactSubmitBtn">Siapkan Pesan WhatsApp</button>
+            </div>
+
+            <div class="form-feedback" id="contactFeedback" hidden role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer surface-roast">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">Toko Kopi LIBS Purbalingga</p>
+        <p class="footer-meta">
+          Brewing &amp; Roasting. Jl. Ahmad Yani No. 7, Selatan Makam Pahlawan, Kandang Gampang, Purbalingga.
+        </p>
+      </div>
+
+      <nav class="footer-links" aria-label="Tautan bawah halaman">
+        <a href="#menu">Menu</a>
+        <a href="#roasting">Roasting</a>
+        <a href="#suasana">Ngopag &amp; Suasana</a>
+        <a href="#lokasi">Lokasi</a>
+        <a href="https://instagram.com/libskopi" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://libskopi.taplink.bio" target="_blank" rel="noopener noreferrer">Taplink</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>Konsep landing page untuk promosi pengembangan web Toko Kopi LIBS Purbalingga. Foto konsep dapat langsung diganti dengan dokumentasi asli kedai.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING ORDER TRAY BAR (appears only when items are noted) -->
+  <div class="order-bar" id="orderBar" hidden role="region" aria-label="Ringkasan catatan pesanan">
+    <div class="container order-bar-inner">
+      <div class="order-bar-summary">
+        <strong id="orderBarCount">0 minuman dicatat</strong>
+        <span class="mono-num" id="orderBarTotal">Rp0</span>
+      </div>
+      <button type="button" class="btn btn-primary btn-compact" id="openOrderModalBtn">Lihat Catatan</button>
+    </div>
+  </div>
+
+  <!-- ACCESSIBLE ORDER NOTE MODAL -->
+  <dialog class="order-modal" id="orderModal" aria-labelledby="orderModalTitle">
+    <div class="modal-header">
+      <h2 id="orderModalTitle">Catatan Pesanan LIBS</h2>
+      <button type="button" class="modal-close-btn" id="closeOrderModalBtn" aria-label="Tutup catatan pesanan">Tutup</button>
+    </div>
+
+    <div class="modal-body">
+      <div id="modalEmptyState" class="modal-empty" hidden>
+        <p>Belum ada minuman yang dicatat. Pilih minuman dari daftar menu terlebih dahulu.</p>
+      </div>
+
+      <ul class="order-items-list" id="orderItemsList"></ul>
+
+      <div class="form-group modal-note-group" id="modalNoteGroup">
+        <label for="orderCustomNote">Catatan tambahan (opsional)</label>
+        <input
+          type="text"
+          id="orderCustomNote"
+          class="input-control"
+          placeholder="Contoh: less sugar, less ice, ambil jam 16.00"
+        >
+      </div>
+
+      <div class="modal-total-row" id="modalTotalRow">
+        <span>Perkiraan total</span>
+        <strong class="mono-num" id="modalTotalPrice">Rp0</strong>
+      </div>
+      <p class="modal-disclaimer">Estimasi mengacu pada harga katalog pesan-antar. Total akhir mengikuti konfirmasi bar Toko Kopi LIBS.</p>
+    </div>
+
+    <div class="modal-footer" id="modalFooterActions">
+      <button type="button" class="btn btn-outline" id="copyOrderBtn">Salin Catatan</button>
+      <a class="btn btn-primary" id="sendOrderWaBtn" href="https://wa.me/6285258462606" target="_blank" rel="noopener noreferrer">Kirim ke WhatsApp</a>
+    </div>
+    <p class="modal-status" id="modalStatus" role="status" aria-live="polite" hidden></p>
+  </dialog>
+</body>
+</html>
